@@ -1,0 +1,10 @@
+{
+  "name": "MindGPT",
+  "description": "A modern, responsive AI web application featuring intelligent conversational chat, rich markdown formatting, voice input, and clean dark-themed interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

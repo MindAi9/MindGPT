@@ -1,0 +1,15 @@
+name = "mindgpt-worker"
+main = "worker.ts"
+compatibility_date = "2026-03-01"
+
+[vars]
+FIREBASE_PROJECT_ID = "mindgpt-a091c"
+
+# Configure encrypted secrets via Wrangler CLI before deploying:
+# npx wrangler secret put GEMINI_API_KEY
+# npx wrangler secret put POLLINATIONS_API_KEY
+# npx wrangler secret put SUPABASE_URL
+# npx wrangler secret put SUPABASE_SERVICE_ROLE_KEY
+# npx wrangler secret put RAZORPAY_KEY_ID
+# npx wrangler secret put RAZORPAY_KEY_SECRET
+# npx wrangler secret put RAZORPAY_WEBHOOK_SECRET
